@@ -57,7 +57,8 @@ print('connection closed')
 ```
 
 ## OUPUT
-<img width="1852" height="992" alt="image" src="https://github.com/user-attachments/assets/29323ae1-7aff-49cd-89c1-dcebce1dc08e" />
+<img width="1333" height="965" alt="image" src="https://github.com/user-attachments/assets/905954e8-91fe-4ef9-b18b-46677f1657ad" />
+
 
 
 ## RESULT
